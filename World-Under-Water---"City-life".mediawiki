@@ -1,0 +1,46 @@
+World Under Water is an experience that guides the player through an underwater landscape journey.
+The goal is to combine art and environmental challenges related to pollution. During the experience the player will journey from a noisy city quay to spectacular ocean landscapes, while seeing how pollution is affecting the wildlife and our ecosystem. 
+
+The player starts off by standing on a city quay: a place full of life and music, but to the point where everything just becomes overwhelming and artificial. The player will be presented a task - a riddle.
+
+     "In Older times, we organised 
+      dramas and opera for players disguised.
+      The stage is empty now, but see
+      a clue at our door that might set you free."
+
+This would lead the player to the opera where the player is presented another riddle.
+     
+     "We are red and point towards clouds - 
+      square our sum to escape the crowds.
+      If you're not sure what to do,
+      cross the bridge over water blue."
+
+The clue is to count the red poles and pass the closest bridge. The player will then be presented a final task, where he or she has to guess the number in order to be able to unlock the underwater journey. 
+
+Image of the first scene: https://drive.google.com/file/d/1kknRpN4mbQTNKmE0zC-1PVTCHRzHERbF/view?usp=sharing
+
+Image of the final task: https://drive.google.com/file/d/1VPW1JVuM9ZHHeCIezhLfpoSawfWFuO0h/view?usp=sharing
+
+* This scene is a prototype of the game A World Under Water. So when the player unlocks the final task, they end up in   
+  a new scene which will be another game/experience. The first scene is for this assignment. 
+
+Influence: 
+The music and visuals for this scene is an abstract interpretation of Grand Canal Dock in Dublin, Ireland.
+This scene is inspired by the game series Myst by solving puzzles and travel to the various landscapes.
+
+Credits:
+The animation figgures (people) are from an assets - Everyday Mothion Pack Free by Gizmozman
+The first person configurations are from the asset - First Person All-in-One by Aedan Graves
+The trees are from the asset - Nature starter Kit2 by Shapes
+The skybox are from the asset - Skybox Series Free by Avinox
+The riddles are written by Galen MacCaba
+
+While the rest of the project is done by me. 
+- the building of the city landscape
+- materials and textures
+- lightning
+- creating walls
+- triggerbox 
+- the numbers game
+- music
+
